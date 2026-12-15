@@ -4,217 +4,99 @@ title: "Objective truth, and what force must answer to"
 kind: essay
 lane: foundations
 published: 2026-09-26
-updated: 2026-11-27
+updated: 2026-12-15
 description: Shared standards let us check claims, correct mistakes, and scrutinize coercive rules. We can build that practical framework without agreeing on every philosophical foundation.
 ---
 
 *Builds on [the Assumptions](/assumptions).*[^base]
 
-I want to begin with the sentence everything I write here hangs on: **there is a way things
-are.**[^a01] Not a way for you and a way for me — a way, full stop, indifferent to preference,
-party, or mood. The world was some way before anyone was here to have opinions about it, and it
-will be some way after.
+I could disagree with you about the nature of reality and still trust you to test the water in my well. In fact, if I’d already tested it and you thought I’d got it wrong, I’d have a particular interest in finding out how you went about it.
 
-That is where my philosophy starts. What I am after reaches further, and it is practical: a
-shared framework. By that I mean standards of evidence and public rules that people on
-different sides accept. Inside it, claims can be checked, mistakes corrected, and coercive
-rules challenged. You may disagree with my account of why those practices work. You may come
-away thinking that framework worth building while rejecting the rest of this project. Even
-then, this essay will have achieved something I want.
+Everything I write here hangs on a sentence you may or may not be willing to grant me. **There is a way things are.**[^a01] The world was some way before anyone was here to have opinions about it, and it will be some way after. In the meantime it’s indifferent to my preferences, my party and my mood, much as I might occasionally wish otherwise.
+
+I’d like to know how much we can do together even if that’s where we part company. We could agree on what would count as evidence that the water was unsafe. We might even agree on the circumstances in which someone could be made to stop drawing from the well. I want a shared framework of that kind, with standards of evidence and public rules that people on different sides accept, room to correct mistakes and a way to challenge the rules themselves. If you think that’s worth building, you can reject the rest of my philosophy and I’ll still have got something I wanted out of writing this.
 
 ## 1. What I am claiming, and what I am not
 
-The claim is narrow. *There is a way things are* says nothing about who knows it, how well
-anyone can know it, or how confident anyone is entitled to be. Those are separate questions,
-and I give them the less comfortable answers. Plenty of truths are out of reach, our
-instruments are partial, and our minds are motivated. Honest inquiry moves toward the facts
-slowly, closing in on them with no promise of arriving, when it moves at all. None of that
-touches the claim. A hidden fact is still a fact. The number of fish in the Atlantic at this
-moment is unknown and unknowable in practice; it is also exactly one number.
+How many fish are there in the Atlantic at this moment? I don’t know, and for all practical purposes nobody can know. It’s still exactly one number.
 
-Notice what the claim rules out. It has to rule something out: a claim that makes no difference anywhere says nothing, and I hold my own claim to that rule first.[^a02] Mine makes no observation more or less likely; its
-difference is in what we may conclude. It rules out *your truth and my truth* as descriptions
-of the world. It permits, cheerfully, your perspective and mine, your values and mine, your
-experience and mine. Perspectives differ because we stand in different places, not because
-there are different worlds to stand in. Two witnesses to a car crash disagree, and we can say
-something precise about that: if two of their claims contradict each other, at most one is
-right. The crash happened one way.
+When I say *there is a way things are*, that’s about the extent of the claim. It leaves open who knows anything about the world, how well we can get to know it and how much confidence we’re entitled to. On those questions I’m considerably less cheerful. Plenty of truths are out of reach, our instruments give us a partial view and we have motives for seeing things the way we do. Even honest inquiry, when it gets anywhere, can spend a very long time closing in on the facts with no promise of arriving. A hidden fact is still a fact.
 
-A second commitment keeps apart two things I lean on throughout. One is the map: our
-description of what is there, which the world can correct. The other is the path we choose
-across it, which I call policy: what we decide, rather than what we find.[^d2] Keeping them
-apart rules out a comfortable retreat: "well, that is true for science, but this domain is
-different." A domain where nothing is the case is not a deeper domain; it is empty of facts,
-and should say so. Most real domains are neither wholly one nor the other: part found, part
-chosen. My own ethics is mixed in exactly this way. Suffering is bad for the one who suffers,
-and I take that to be found. Much of the rest of morality I take to be chosen. Wherever there
-is a fact of the matter, disagreement is a problem with a possible resolution. Wherever there
-is not, we are no longer describing — we are choosing, and I insist on saying so out loud. I
-keep the map and the path apart everywhere.
+There’s a fair objection here. If I can say this however the world turns out to be, what have I actually said? I hold that a claim that makes no difference anywhere says nothing, and I owe you an answer for my own claim first.[^a02]
+
+It makes no observation more or less likely. The difference it makes is to what we may conclude, and a disagreement is a good place to see it. Two witnesses to a car crash can have quite different experiences of it. I’m quite happy to speak of your perspective and mine, your values and mine, and of how different things can look from opposite sides of a road. Perspectives differ because we stand in different places, not because there are different worlds to stand in. What my claim rules out is *your truth and my truth* as descriptions of the world. If two things the witnesses say about the crash contradict each other, at most one of them is right. The crash happened one way.
+
+I also keep two things apart throughout: describing the world and making choices. My image for the difference is a map and the path we choose across it. The world can correct my map. Which path to take is a question of policy, the word I’ll use here for what we decide.[^d2]
+
+I sometimes hear that this business of answering to the way things are is all very well for science, but that some other field is different. In what respect? If there’s a fact of the matter, we have a disagreement with a possible resolution. If there are no facts in the field at all, we’ve stopped describing and started choosing, and I insist on saying so out loud. Most real subjects are mixed, part found and part chosen, my own ethics included. I take it that suffering is bad for the one who suffers, and that we’ve found something out in saying so. Much of the rest of morality I take to be chosen. I want to be as candid about making those choices as I am about making a claim you can dispute.
 
 ## 2. The referee
 
-Now watch what the sentence *does*. Two people disagree about something that matters — a
-dosage, a bridge load, whether the well water is safe. If there is a way things are, their
-disagreement has a referee. Not a person: a direction. There is something the dispute is
-*about*, sitting outside both of them, that their claims can be checked against. They can be
-wrong. They can find out. The argument can *end* — not by one side tiring, but by the world
-answering.
+One advantage of being able to get the water wrong is that we have somewhere to take the argument. Whether the water is safe to drink is independent of who owns the well or who’s most persuasive. Given a test we both accept, the argument can actually end while we both still have plenty of energy left for it.
 
-Every practice we trust works this way. Engineering is argument refereed by collapse. Medicine
-is argument refereed by mortality. Navigation is argument refereed by the coastline. The
-referee is often slow, often expensive to consult, sometimes cruel — but it is there, and both
-parties accept the same ways of consulting it. What makes their disagreement a *conversation*
-rather than a contest is those shared tests and standards of evidence, not a shared philosophy
-of what is real. The loser of a refereed argument has not been defeated by the winner. He has
-been corrected by the world, and the winner is answerable to the same referee on the next
-question. That is why refereed losing is survivable, even useful. Nobody submits to a person;
-both submit to the way things are.
+That’s what I mean by saying that a factual disagreement has a referee. It gives us a direction in which to look for an answer. How much weight will the bridge take? What dose should we give to get a particular effect? Every practice we trust depends on being able to check our answers against something outside either of us. Engineering is argument refereed by collapse. Medicine is argument refereed by mortality. Navigation is argument refereed by the coastline.
 
-It does not always end that way, and I will not pretend otherwise. Some disagreements run all
-the way down to where argument no longer tells the two sides apart. Each stands on a last
-premise, and neither has anything left that the other is obliged to accept. ("Last" marks where
-these two stopped, not where the reasons end.) There the world does not answer, or does not
-answer yet.
+The referee is often slow and expensive to consult, and sometimes cruel. Even so, there’s a considerable advantage to losing an argument this way. I can concede that I got the load wrong without conceding that you’re entitled to settle the next question. You’ll have to answer to the same referee I did. Losing on those terms is survivable, even useful, and what makes that sort of conversation possible is our agreement about how to test the claims and weigh the evidence. We might have arrived at that agreement by quite different philosophies.
 
-Even then, the opening claim still matters: if the last premises are contradictory claims about
-the world, at most one can be true. The deadlock reflects ignorance, not two equally good
-answers.[^deadlock] Where a last premise is an aim rather than a claim about the world, we have
-crossed from the map to the path, and there may be no fact to find. That much follows from the
-opening claim alone, and the claim is a mild one as metaphysics goes. The consequence binds everyone who grants the claim, me included. Against someone who refuses it, the claim is itself my last
-premise, set against theirs. That limits what this argument proves; it does not show that we
-cannot cooperate on a practical question.
+Some arguments do run all the way down to a premise on either side that the other person has no obligation to accept. I’ll call these our last premises. “Last” marks where the two of us stopped, not where the reasons end. Neither of us has anything left that the other is obliged to accept, and the world hasn’t answered, or hasn’t answered yet.
 
-Will the ignorance lift? I expect sustained inquiry tested against reality to improve our grasp
-of particular questions over time. What supports the expectation is a requirement: a theory
-that replaces another has to account for the older theory's well-supported successes, where
-they were tested. The expectation is a further, weaker commitment, and it does not promise that
-any particular ignorance will lift.[^a07]
+It matters a good deal what sort of premise we’ve stopped at. If our last premises are contradictory claims about the world, at most one can be true. The deadlock is a matter of our ignorance. We haven’t found two equally good answers.[^deadlock] If what we’ve come up against is a difference in what we want, we’ve crossed from the map to the path. There may be no fact to find.
 
-Someone who does not accept all of my account of what is real may still accept tests that can
-correct either of us. Sharing workable standards of evidence and public rules does not require
-us to agree on every question about what is ultimately real.[^035] Two investigators could
-disagree about whether a reality no one can ever reach is in some definite state, and still
-agree on how to test the water. That gives them something useful to do together without
-settling the deeper question first. So we should find out what the other person actually
-accepts before treating a philosophical disagreement as a refusal to answer to evidence.
+That’s as far as *there is a way things are* takes me. Anyone who grants it is bound by the consequence, myself included. With someone who refuses it I’ve just described my own predicament. That sentence is my last premise, and they have theirs.
+
+I do expect sustained inquiry tested against reality to improve our grasp of particular questions over time. What supports that is a requirement. A new theory has to account for the well-supported successes of the theory it replaces, in the places where those successes were tested. We get to keep something of what we learned even when we have to correct our account of it. That expectation is a further, weaker commitment of mine. I can’t promise that any particular ignorance will lift.[^a07]
+
+None of that stops us from working together. We can share standards of evidence and public rules without agreeing on every question about what is ultimately real.[^035] Two investigators could disagree about whether a reality no one can ever reach is in any definite state, and still agree down to the last detail on how to test the water. So we should find out which tests the other person would actually accept before we take a difference in philosophy to mean they’re unwilling to be corrected by evidence.
 
 ## 3. The tell
 
-Here is a pattern you have seen this year, whatever year you are reading in. A public number
-comes out — a rate, a count, a cost. One side embraces it without checking. The other side
-dislikes what it shows.
+A number makes the news — a rate, a count, a cost — and people who are delighted with it pass it on without checking. Somebody on the other side asks who paid for the study.
 
-There are more honest responses to a number you dislike than the usual fight admits. *The
-measurement is wrong, and here is a better one.* *The measurement is right, and here is why it
-means something else.* And a third, which I want to protect: *the measurement is unreliable,
-here is why, and I do not yet know the true value.* A broken thermometer can be thrown out
-before you own a working one. Who funded a study, how its sample was chosen, who declined to
-answer, whether the thing counted is the thing claimed — all of that is evidence about
-reliability. Asking after it is doing the map's work, not leaving the map. All three responses
-accept the referee; all three can lose.
+It’s a good question. So are the questions about how the sample was chosen, who declined to answer and whether the thing counted was the thing the authors say they counted. All of that bears on how much trust the figure deserves.
 
-The tell is none of these. It is when the story of where a number came from is offered as a
-*complete substitute* for looking at the number. "The number is theirs" is the whole reply. No
-correction the other side could make, and no re-measurement by anyone, would let the result
-count. If that is all there is, such a reply says nothing about the world. It does not say the
-world is other than measured, or that the instrument is broken in some way a better instrument
-could fix. Allegiance to the claimant, or hostility toward them, has taken the place of an
-assessment of the claim.[^tell]
+There’s more room for honest disagreement here than the usual fight allows. You might be able to show that the measurement is wrong and produce a better one. You might accept the measurement and give a quite different account of what it means. The answer I’m particularly keen to keep available is *I can tell you what’s wrong with this measurement and I have no idea what the right figure is.* You can throw out a broken thermometer before you own a working one. All three answers give the other person something they can check and, quite possibly, prove wrong.
 
-Now go back to the public number, suppose the other side's reply is just that, and run the test
-on both moves. The embrace fails quietly, and usually innocently. An unchecked number is most
-often accepted out of ordinary trust in a familiar source, trust nobody has calibrated. But a
-number nobody checked answers to the source, not the world; if it turns out right, that was
-luck.
+Suppose the whole reply is “It’s their number.” How would I tell whether that’s a reasonable reservation about the source or whether the speaker has given up on the inquiry altogether?
 
-When it fails, the rejection fails loudly, and at a precise point. The point is not "who
-produced it?", which is a fair question with a checkable answer. It is what comes next. The
-first follow-up is "so is the instrument broken, and how?" Having no answer to it proves little
-on its own. The speaker may lack the expertise to say, or may be fairly discounting a source
-whose track record has earned a discount. The question that tells is the second: "what would a
-measurement you *would* accept look like?" Suppose the answer is nothing, and no measurement
-from them could ever count. Then the reply was never "the world is otherwise," or even "this
-thermometer is broken." It was "no number from them can bind us."
+“Do you think there’s something wrong with the instrument? What is it?” will get me some of the way. Failure to answer won’t tell me much by itself. I can have good reason to distrust a source on the strength of its record without knowing enough about the instrument to say where it went wrong this time.
 
-In neither move, as described, does the evidence do the deciding. One rests on trust nobody has
-checked, the other on a refusal nothing could answer. Investigating bias is legitimate.
-Refusing to count a result solely because it comes from the other side is something else. Whatever checks or corrections are offered, that refusal blocks the shared practice I am asking for: checking claims and correcting mistakes.[^bias]
+The question I’m really interested in is “What would a measurement you *would* accept look like?” Suppose no correction the authors could make, and no repeat of the measurement by anyone, would ever allow the result to count. Then the story of where the number came from has become a *complete substitute* for looking at it. That’s what I call the tell. I’ve learned where the speaker stands in relation to the people who made the claim. I’ve learned nothing about whether the world is as they measured it.[^tell]
+
+It’s easy to miss the quieter failure on the side that liked the number. Most often somebody has taken it on ordinary, quite innocent trust in a familiar source. How well founded was that trust? In the case I’m describing nobody checked that either, so if they got it right they were lucky.
+
+In one case a familiar name was enough to let the figure through. In the other, a name was enough to keep it out however thoroughly anyone checked it. Investigating bias is part of finding out whether a claim is true. Refusing to let a result count solely because it comes from the other side, whatever checks or corrections are offered, makes it impossible for us to do that work together.[^bias]
 
 ## 4. What force must answer to
 
-Coercion needs a justification, and the facts are one part of it. Whether the accusation
-against someone is true is one question; whether the rule under which they would be coerced is
-justified is another.
+I can think of at least two public rules we could apply with considerable accuracy. One sets a speed limit. The other requires us to imprison everyone with blue eyes.
 
-Take two public rules: a speed limit, and a rule that people with blue eyes must be imprisoned.
-Each could have a perfectly checkable trigger, the fact that sets it off: a driver's speed can
-be measured, and so can the colour of someone's eyes. Applying the blue-eyes rule with perfect
-accuracy would not justify it. What a rule permits has to be defended too, and that defence
-belongs to policy; it cannot be read straight off a measurement.
+We can measure the speed of a car and we can establish the colour of someone’s eyes. In each case we have a checkable trigger, the fact that sets the rule off. We could apply the second rule without ever imprisoning a brown-eyed person by mistake, and that wouldn’t justify it.
 
-Here is the policy I defend. Inside a shared framework, a rule that coerces people must be
-stated publicly, and the facts that trigger it must be open to scrutiny.[^p4]
+Coercion needs a justification, and the facts are one part of it. What happened matters enormously to the person accused. So does the question of what anyone is entitled to do to them if the accusation is true. The defence of a rule and of the response it permits belongs to policy, and no improvement in the accuracy of the measurement will supply it.
 
-Inside the framework, factual scrutiny constrains how a rule is applied. An accusation must
-answer to evidence about something neither side controls. The accuser can be wrong, and the
-process must leave room to challenge the accusation. That takes justified standards of evidence
-and procedures for challenge, not a perfect instrument. Those standards need a defence of their
-own: an uncertain danger may justify a precaution, while what evidence would justify punishment
-is a further question.[^scrutiny]
+Here’s the part I think we owe one another as a matter of policy inside a shared framework. Any rule that coerces people must be stated publicly, and the facts that trigger it must be open to scrutiny.[^p4]
 
-That is the link between truth and force, and its limit. A claim about what happened must not
-become true merely because the more powerful party asserts it. But neither a correct accusation
-nor a public rule is enough, on its own, to establish that a particular use of force is
-justified.
+For that to mean anything, an accusation has to answer to evidence about something neither party controls. The accuser can be wrong about what happened. How does the accused get to challenge their account? What standard of evidence has to be met? We need defensible answers to both questions even when the instrument we have is imperfect. An uncertain danger may warrant a precaution. What evidence would warrant punishment is a further question.[^scrutiny]
 
-What does defend a rule? My answer is conditional. The norms of a shared life bind whoever
-wants in, and are silent toward those who don't. Inside it, a coercive rule is defended when
-the people who want in could accept it as a term of living together, whatever else they believe
-about the world.[^defend] This is not a new idea. John Rawls argued that people holding
-incompatible worldviews can still share the terms of a political life, and the cooperation I
-hope for is close to his in aim.
+That’s the connection I see between truth and force, and about as far as it goes. The more powerful party can’t make an accusation true by asserting it, and mustn’t be allowed to act as if it could. Even a true accusation under a public rule leaves us with the work of justifying that particular use of force.
 
-"Could accept" includes grudging acceptance. A rule may cut against someone's convictions, but
-not so far that they would rather leave the shared life. They stay because staying is worth
-more to them by their own weighing. That is the threshold for a rule to count as defended. It
-is lower and less comfortable than Rawls's, which asks for reasonable endorsement. I think it
-is closer to how real people actually manage to live together, and it says plainly where
-justification runs out.[^rawls] The test I prefer is stricter, and I hold it the better
-standard to write rules by: if this rule were in place, would I agree to be its subject? It is
-the old role-reversal form of the Golden Rule. Both are practical standards for real people
-living together, not a claim to have found the morally right rule for perfectly informed,
-idealised agents.
+How much would it take to defend the rule itself? My answer depends on who wants to live together on the terms we’re discussing. The norms of a shared life bind whoever wants in. They’re silent towards those who don’t. Among the people who want in, a coercive rule counts as defended if they could accept it as a term of living together, whatever else they believe about the world.[^defend]
 
-The threshold only works for people who can choose. If you can neither reject a rule nor leave,
-the rule is not a policy you are party to; for you it is part of the terrain, like the weather.
-It is still a policy for whoever imposes it, and they owe an answer. A rule imposed on people
-who cannot realistically leave has to pass the stricter test: would I, the one imposing it,
-agree to be its subject? And it stays bounded by the limits that never depend on anyone's
-agreement: established suffering always counts, and the institutional ban on torture stays
-absolute.[^noexit] Taking someone's options away when you could leave them open and still
-achieve the desired outcome is itself a wrong. That holds even if the person does not know what they are missing and is content: seen
-with the full picture in view, they are deprived of ways they could have grown.
+John Rawls thought people with incompatible views of the world could still share the terms of a political life. I’m after much the same thing, though I’d settle for considerably less than the reasonable endorsement he asks for.[^rawls] I include grudging acceptance. I might dislike a rule intensely, even think it goes against my convictions, and still find that on balance living with you on those terms is worth more to me than leaving. It’s my weighing that counts in my case, and yours in yours. Where one of us would rather leave, that defence runs out.
 
-Now run the two rules from the start of this section through both tests. The speed limit: the
-driver who likes speed accepts it grudgingly rather than emigrate, so it passes the threshold.
-If I picture a child near the road, I would agree to be fined under it, so it passes the
-stricter test too. The blue-eyes rule: a blue-eyed person who could leave would rather go than
-live under it, so it fails the threshold. For one who cannot leave, the threshold is silent,
-and the rule meets the stricter test instead. It fails, since nobody would agree to be imprisoned for the colour of their eyes. A checkable trigger could never have told the two
-rules apart.
+It’s an uncomfortable threshold. I think it comes fairly close to how people actually manage to live together. When it comes to writing a rule, though, I hold a stricter test to be the better standard. Would I agree to be subject to the rule I’m proposing? It’s the old role reversal of the Golden Rule. Both standards are meant for people as we are. I make no claim to have worked out which rule perfectly informed, idealised people ought to choose.
 
-Outside a shared framework, the case is harder. In the real world each side faces pressure of
-time and resources, and negotiating a shared framework is often infeasible and sometimes
-impossible. There, force is the ultimate conflict resolver. It resolves; it does not justify,
-and winning confers no legitimacy. The same two limits still hold: the other side's suffering
-still counts, and the institutional ban on torture I hold remains absolute. Neither depends on
-the other side agreeing to my framework.[^outside]
+There’s an obvious difficulty with treating a willingness to stay as any kind of answer if you can’t leave. When you can neither reject a rule nor get away from it, it’s part of the terrain for you, much like the weather. It’s still a choice for whoever imposes it, and they owe you an answer. A rule imposed on people with no realistic way out has to pass the stricter test, whoever is doing the imposing. Would they agree to live under it themselves?
 
-Better information can remove factual disagreements and show where a peaceful agreement is
-possible. But even perfect information does not guarantee that two sides want compatible
-things, or a settlement both can accept.[^info] Where their aims remain incompatible, this page
-does not make them compatible. Nor does it supply a shared tribunal where none exists.
+Two limits hold whatever either of us agrees to. Established suffering always counts, and the institutional ban on torture stays absolute.[^noexit] There’s also a wrong in taking away options I could have left you while still achieving what I set out to do. You might be perfectly content and have no idea what you’re missing. With the full picture in view we can still see the ways you might have grown that I’ve closed off.
+
+Back to my two rules, then. The driver who likes to go fast would sooner put up with the speed limit than emigrate. That’s as much enthusiasm as the threshold requires. As for the stricter test, I picture a child near the road and I’d agree to be fined under that rule myself.
+
+A blue-eyed person free to go would rather leave than face prison for the colour of their eyes. For someone who can’t go, the threshold has nothing to tell us. The stricter test does. Nobody would agree to be imprisoned for the colour of their eyes. A checkable trigger could never have told the two rules apart.
+
+There are conflicts in which the parties share no framework, and with the time and resources they have, negotiating one is often impractical and sometimes impossible. There, force is the ultimate conflict resolver. It resolves; it does not justify, and winning confers no legitimacy on the outcome. The other side’s suffering still counts, and the institutional ban on torture I hold to is still absolute. Neither depends on anyone joining me in my framework.[^outside]
+
+Better information can settle a factual dispute and sometimes show that a peaceful agreement is possible. Even if each knew everything there was to know, they might still want incompatible things and find no settlement they could both accept.[^info] I have no way of making their aims compatible, or of giving them a tribunal they both recognise where none exists.
 
 <div class="argmap" role="figure" aria-label="Factual accountability and justification of force">
 <p><span class="tag map">map</span> Factual claims answer to a reality neither party controls. <em>(<a href="/assumptions#a0-1">A0.1</a>)</em></p>
@@ -227,16 +109,11 @@ does not make them compatible. Nor does it supply a shared tribunal where none e
 
 ## 5. What I hope we can share
 
-My own commitment remains that there is a way things are, independent of what anyone prefers.
-What I hope to share with you is a practical commitment: seek workable common standards, let
-evidence correct either side, and keep public rules and their application open to challenge.
-You do not have to accept this whole project to join that effort. Agreement does not make every
-rule just; the rules still need a defence. Uncertainty does not disappear because we cooperate.
-The arguments that follow remain open to your criticism.
+If the test came back saying the water was unsafe, I’d want to know how you took the sample and whether we could repeat it. I’d also want to know what rule allowed you to close my well, how I could challenge it, and whether you’d accept the same rule if it were your well. You’d be entitled to ask me every one of those questions if our positions were reversed.
 
-The next essay goes back to the public number, the kind that describes people: what a number
-about a group can tell us about the person in front of you, and why evidence, treatment, and
-publication require distinct judgments.
+I’m committed to there being a way things are, whatever either of us would prefer. What I hope we can agree to do together is look for workable common standards, let the evidence correct either of us, and keep both our public rules and the way we apply them open to challenge. Agreement won’t make every rule just, and the rules we agree on will still need a defence. We can do all this and still be uncertain, and still disagree about most of what I’ve written here. I’d like you to hold the arguments that follow to the same scrutiny.
+
+Many of the numbers we’re forever arguing about describe whole groups of people. How much does a number like that tell you about the person in front of you? What are you entitled to do with that knowledge, and how should you tell other people what you’ve learned? Those questions come apart often enough to deserve an essay of their own.
 
 *Next: [Statistics — the most important tool, and the most abused](/statistics).*
 
@@ -252,7 +129,7 @@ publication require distinct judgments.
     remain possible, which inferences are licensed, or which actions a policy permits." And:
     "In the empirical case, content is how far a claim shifts the distribution over possible
     observations given its background; a claim leaving every observation exactly as likely has
-    none *empirically*." Applied to the opening sentence, precisely: this claim makes no
+    none *empirically*." Applied to *there is a way things are*, precisely: this claim makes no
     observation more or less likely than it was; its difference is in what may be inferred.
 
 [^d2]: [A0.D2](/assumptions#a0-d2): "Map and policy are different registers and never trade places." And: "The map is refereed by reality; the policy is refereed by nothing but whether it
