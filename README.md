@@ -12,10 +12,12 @@ publishes.
   lane, number, dates and a one-line description. What is here is published; drafts do not
   live in this repository.
 - `src/pages/` -- the site: landing, essay index, essay pages, the Assumptions register, about.
-- `src/styles/site.css` -- the palette and the landing-page motion system.
-- `public/landing.js` -- the confluence: letters ride two currents to the centre, collide,
-  and settle into a sentence; a particle river calms as you scroll. Progressive -- with no
-  JavaScript, or with reduced motion requested, the page reads the same.
+- `src/styles/site.css` -- shared palette and navigation. The river on the home page is a still print.
+- `src/plates/NN.json` -- ordered illustration list for each numbered essay. Give each plate
+  a descriptive `alt`, a short `caption` and a `before` anchor. Use an empty string for the
+  first anchor, then unique opening words from successive top-level paragraphs or headings.
+  Put the matching 4:3 illustrations in `public/plates/NN/1.svg`, `2.svg` and so on. The
+  build checks that each anchor and file exists. Text and footnotes stay in the Markdown.
 
 ## Lanes
 

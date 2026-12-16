@@ -38,8 +38,9 @@ export function initSidenotes(doc = document, win = window) {
     aside.prepend(num);
 
     // Insert after the top-level block holding the ref, after any earlier note from that block.
+    const container = ref.closest('.passage > .text') ?? prose;
     let block = ref;
-    while (block.parentElement && block.parentElement !== prose) block = block.parentElement;
+    while (block.parentElement && block.parentElement !== container) block = block.parentElement;
     (lastAfter.get(block) ?? block).after(aside);
     lastAfter.set(block, aside);
 
@@ -64,11 +65,13 @@ export function initSidenotes(doc = document, win = window) {
   function layout() {
     const vw = doc.documentElement.clientWidth;
     const proseRect = prose.getBoundingClientRect();
-    const gap = BREAKOUT_EM * parseFloat(win.getComputedStyle(prose).fontSize) + BREAKOUT_PAD;
+    const gap = article.classList.contains('illustrated') ? 30 :
+      BREAKOUT_EM * parseFloat(win.getComputedStyle(prose).fontSize) + BREAKOUT_PAD;
     prose.style.setProperty('--note-gap', `${gap}px`);
     // Notes off: no margin column; markers stay and open their note inline, as on a phone.
-    const fits =
-      !article.classList.contains('notes-off') && marginFits(vw, proseRect.right, NOTE_MIN, gap, GUTTER);
+    const space = marginFits(vw, proseRect.right, NOTE_MIN, gap, GUTTER);
+    if (toggle && article.classList.contains('illustrated')) toggle.hidden = !space;
+    const fits = !article.classList.contains('notes-off') && space;
     article.classList.toggle('notes-margin', fits);
     if (!fits) {
       for (const n of notes) n.aside.style.top = '';
@@ -116,6 +119,7 @@ export function initSidenotes(doc = document, win = window) {
   // First pass runs now: a background tab never fires animation frames, and would keep notes hidden.
   layout();
   win.addEventListener('resize', schedule);
+  article.querySelector('.tools details')?.addEventListener('toggle', schedule);
   win.addEventListener('load', layout);
   doc.addEventListener('visibilitychange', layout);
   doc.fonts?.ready.then(layout);

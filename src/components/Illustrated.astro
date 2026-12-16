@@ -1,0 +1,60 @@
+---
+import { existsSync } from 'node:fs';
+import { passages } from '../scripts/passages.js';
+import '../styles/illustrated.css';
+
+interface Props { number: string; title: string }
+interface Plate { before: string; alt: string; caption: string }
+const { number, title } = Astro.props;
+const sequences = import.meta.glob<Plate[]>('../plates/*.json', { eager: true, import: 'default' });
+const sequence = sequences[`../plates/${number}.json`];
+if (!sequence?.length) throw new Error(`Missing illustrations for essay ${number}`);
+const panels = passages(await Astro.slots.render('default'), sequence).map((plate: Plate & { html: string }, i: number) => {
+  const src = `/plates/${number}/${i + 1}.svg`;
+  if (!existsSync('public' + src) || !plate.caption || !plate.alt) throw new Error(`Incomplete plate: ${src}`);
+  return { ...plate, src };
+});
+---
+<div class="prose">
+  {panels.map((panel, i) => (
+    <div class="passage" id={`scene-${i + 1}`}>
+      {i === 0 && <slot name="opening" />}
+      <figure class="plate">
+        <img src={panel.src} alt={panel.alt} width="640" height="480" loading={i ? 'lazy' : 'eager'} />
+        <figcaption>
+          <span>{i + 1} / {panels.length}</span>
+          {panel.caption}
+        </figcaption>
+      </figure>
+      <div class="text" set:html={panel.html} />
+    </div>
+  ))}
+</div>
+<dialog class="sequence" aria-label={`In pictures · ${title}`}>
+  <form method="dialog">
+    <span>Essay {number} &nbsp; / &nbsp; In pictures</span>
+    <button>Close &nbsp; ×</button>
+  </form>
+  <div class="prints">
+    {panels.map((panel, i) => (
+      <a href={`#scene-${i + 1}`}>
+        <figure>
+          <img src={panel.src} alt={panel.alt} width="640" height="480" loading="lazy" />
+          <figcaption>{panel.caption} <span>Read passage {i + 1} &rarr;</span></figcaption>
+        </figure>
+      </a>
+    ))}
+  </div>
+</dialog>
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('.sequence')!;
+  const button = document.querySelector<HTMLButtonElement>('.pictures')!;
+  if (dialog.showModal) {
+    button.hidden = false;
+    button.addEventListener('click', () => {
+      dialog.showModal();
+      dialog.scrollTop = 0;
+    });
+    for (const link of dialog.querySelectorAll('a')) link.addEventListener('click', () => dialog.close());
+  }
+</script>

@@ -1,58 +1,64 @@
 ---
 import Base from '../layouts/Base.astro';
+import Illustrated from '../components/Illustrated.astro';
 import { getCollection, render } from 'astro:content';
 import '../styles/notes.css';
 
 export async function getStaticPaths() {
   const essays = await getCollection('essays', ({ data }) => data.kind === 'essay');
-  return essays.map((e) => ({ params: { slug: e.id }, props: { essay: e } }));
+  essays.sort((a, b) => a.data.number.localeCompare(b.data.number));
+  return essays.map((essay, i) => ({
+    params: { slug: essay.id }, props: { essay, next: essays[i + 1] }
+  }));
 }
 
-const { essay } = Astro.props;
-const { Content } = await render(essay);
+const { essay, next } = Astro.props;
+const { Content, headings } = await render(essay);
 const d = essay.data;
+const sections = headings.filter(h => h.depth === 2 && h.slug !== 'footnote-label');
 const fmt = (x: Date) => x.toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' });
-const laneLabel = d.lane === 'event-horizon' ? 'event horizon' : d.lane;
-const teal = d.lane === 'timeless' || d.lane === 'event-horizon';
 ---
 <Base title={d.title} description={d.description} ogType="article">
   <Fragment slot="head">
     <meta property="article:published_time" content={d.published.toISOString()} />
     {d.updated && <meta property="article:modified_time" content={d.updated.toISOString()} />}
   </Fragment>
-  <div class="page-wrap">
-    <article class="read">
-      <div class="eyebrow">
-        <span class:list={['num', { 'lane-teal': teal }]}>{d.number}</span>
-        <span class:list={{ 'lane-teal': teal }}>{laneLabel}</span>
-        <span class="date">{fmt(d.published)}{d.updated ? ` · revised ${fmt(d.updated)}` : ''} · <span title="Pre-1.0: the wording may still change.">early access</span></span>
-      </div>
-      <h1>{d.title}</h1>
-      <p class="lede">{d.description}</p>
-      {d.speculative ? (
-        <div class="builds-on speculative">
+  <article class="read illustrated">
+    <Illustrated number={d.number} title={d.title}>
+      <header class="opening" slot="opening">
+        <div class="overline"><a href="/essays">Essay {d.number}</a> &nbsp; / &nbsp; {d.lane.replace('-', ' ')}</div>
+        <h1>{d.title}</h1>
+        <p class="lede">{d.description}</p>
+        <div class="dates">
+          {fmt(d.published)}{d.updated ? ` · revised ${fmt(d.updated)}` : ''} · <span title="Pre-1.0: the wording may still change.">early access</span>
+        </div>
+        {d.speculative && <div class="builds-on speculative">
           <strong>position taken under uncertainty</strong>
           <span>dated {fmt(d.published)}; it may be wrong, and it says where.</span>
+        </div>}
+        <div class="tools">
+          <button type="button" class="pictures" aria-haspopup="dialog" hidden>
+            <svg viewBox="0 0 24 20" aria-hidden="true"><path d="M1 2h22v16H1zM1 15l6-6 5 5 4-4 7 7"/><circle cx="15" cy="6" r="1.5"/></svg>
+            In pictures
+          </button>
+          {sections.length > 0 && <details>
+            <summary>Sections</summary>
+            <nav aria-label="Essay sections">
+              {sections.map(h => <a href={`#${h.slug}`}>{h.text}</a>)}
+            </nav>
+          </details>}
+          <button class="notes-toggle" type="button" aria-pressed="true" hidden>precise notes: on</button>
         </div>
-      ) : (
-        <div class="builds-on">
-          <span>builds on</span>
-          <a href="/assumptions">A0 &middot; the Assumptions</a>
-          {d.number !== '01' && <a href="/objective-truth">01 &middot; Objective truth</a>}
-          {d.number !== '01' && d.number !== '02' && <a href="/statistics">02 &middot; Statistics</a>}
-        </div>
-      )}
-      <button class="notes-toggle" type="button" aria-pressed="true" hidden>precise notes: on</button>
-      <div class="prose">
-        <Content />
-      </div>
-      <div class="after">
-        <a href="/essays">&larr; all essays</a>
-        {d.substack && <a href={d.substack} class="mono">also on Substack</a>}
-        <a href="/assumptions">the assumptions this rests on &rarr;</a>
-      </div>
-    </article>
-  </div>
+      </header>
+      <Content />
+    </Illustrated>
+    <div class="after">
+      {next && <a class="next" href={`/${next.id}`}>Next · {next.data.title} &rarr;</a>}
+      <a href="/essays">&larr; all essays</a>
+      {d.substack && <a href={d.substack} class="mono">also on Substack</a>}
+      <a href="/assumptions">the assumptions this rests on &rarr;</a>
+    </div>
+  </article>
 </Base>
 
 <script>
