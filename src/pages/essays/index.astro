@@ -48,9 +48,9 @@ const lanes: { key: 'timeless' | 'methods' | 'applied' | 'event-horizon'; label:
         {foundations.map((f, i) => f.entry ? (
           <li>
             <a class:list={['entry', { teal: i === 1 }]} href={href(f.entry)}>
-              <span class="num">{f.number}</span>
+              <img class="miniature" src={f.number === "A0" ? "/keystone.png" : `/plates/${f.number}/1.svg`} width="160" height="120" alt="" />
               <div>
-                <h3>{f.entry.data.title}</h3>
+                <h3>{f.number} · {f.entry.data.title}</h3>
                 <p>{f.entry.data.description}</p>
                 <div class="meta">{fmt(f.entry.data.published)}</div>
               </div>
@@ -82,9 +82,9 @@ const lanes: { key: 'timeless' | 'methods' | 'applied' | 'event-horizon'; label:
               {entries.map((e) => (
                 <li>
                   <a class="entry" href={href(e)}>
-                    <span class="num">{e.data.number}</span>
+                    <img class="miniature" src={`/plates/${e.data.number}/1.svg`} loading="lazy" width="160" height="120" alt="" />
                     <div>
-                      <h3>{e.data.title}</h3>
+                      <h3>{e.data.number} · {e.data.title}</h3>
                       <p>{e.data.description}</p>
                       <div class="meta">{fmt(e.data.published)}{e.data.speculative ? ' · under uncertainty' : ''}</div>
                     </div>
@@ -100,3 +100,9 @@ const lanes: { key: 'timeless' | 'methods' | 'applied' | 'event-horizon'; label:
     })}
   </div>
 </Base>
+
+<style>
+  .lane .entry:has(.miniature) {grid-template-columns:clamp(130px,18vw,220px) 1fr; gap:clamp(20px,3vw,48px); align-items:center; }
+  .miniature { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; }
+  @media(max-width:620px){ .lane .entry:has(.miniature) {grid-template-columns:100%; gap:16px; } .miniature { max-width:340px; } }
+</style>

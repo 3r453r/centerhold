@@ -15,14 +15,14 @@ const panels = passages(await Astro.slots.render('default'), sequence).map((plat
   return { ...plate, src };
 });
 ---
-<div class="prose">
+<div class="prose" style={`--etching: url(/etchings/${number}.svg)`}>
   {panels.map((panel, i) => (
     <div class="passage" id={`scene-${i + 1}`}>
       {i === 0 && <slot name="opening" />}
       <figure class="plate">
         <img src={panel.src} alt={panel.alt} width="640" height="480" loading={i ? 'lazy' : 'eager'} />
         <figcaption>
-          <span>{i + 1} / {panels.length}</span>
+          <span aria-label={`Illustration ${i + 1} of ${panels.length}`}>{i + 1} / {panels.length}</span>
           {panel.caption}
         </figcaption>
       </figure>

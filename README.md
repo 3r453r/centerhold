@@ -1,6 +1,6 @@
 # Centrehold
 
-Essays from the quiet part of the river. Live at [centrehold.com](https://centrehold.com).
+A meeting place for ideas. Live at [centrehold.com](https://centrehold.com).
 
 This repository is the canonical source of every published essay: the markdown under
 `src/content/essays/` is the text of record, and the site is built from it. Pushing to `main`
@@ -12,12 +12,14 @@ publishes.
   lane, number, dates and a one-line description. What is here is published; drafts do not
   live in this repository.
 - `src/pages/` -- the site: landing, essay index, essay pages, the Assumptions register, about.
-- `src/styles/site.css` -- shared palette and navigation. The river on the home page is a still print.
+- `src/styles/site.css` -- shared palette and navigation. The homepage uses the still bridge print in `public/keystone.png`.
 - `src/plates/NN.json` -- ordered illustration list for each numbered essay. Give each plate
   a descriptive `alt`, a short `caption` and a `before` anchor. Use an empty string for the
   first anchor, then unique opening words from successive top-level paragraphs or headings.
   Put the matching 4:3 illustrations in `public/plates/NN/1.svg`, `2.svg` and so on. The
   build checks that each anchor and file exists. Text and footnotes stay in the Markdown.
+
+The story details in `public/etchings/` sit outside the reading column. The dated phone edition at `public/centrehold.pdf` is a static collection of the six illustrated essays. Refresh that edition when revising the essays.
 
 ## Lanes
 

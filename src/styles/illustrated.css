@@ -139,3 +139,25 @@ html:has(.sequence[open]) { overflow:hidden; }
   .illustrated .tools, .sequence { display:none; }
   .plate { break-inside:avoid; }
 }
+
+/* A faint engraving under each print, clear of the type and the notes. */
+@media screen {
+  .illustrated .plate::after {
+    content:"";
+    display:block;
+    width:min(95%,360px);
+    aspect-ratio:392/80;
+    margin:clamp(15px,3vh,36px) auto 0;
+    background:var(--sea);
+    -webkit-mask:var(--etching) center / contain no-repeat;
+    mask:var(--etching) center / contain no-repeat;
+    opacity:.38;
+  }
+  .illustrated .passage:nth-child(even) .plate::after { background:var(--accent); }
+}
+@media (max-width:949px) {
+  .illustrated .plate::after { width:68%; margin-top:1em; }
+}
+@media (min-width:950px) and (max-height:770px) {
+  .illustrated .plate::after { width:62%; margin-top:12px; }
+}

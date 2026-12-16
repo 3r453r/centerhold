@@ -55,6 +55,7 @@ const fmt = (x: Date) => x.toLocaleDateString('en-GB', { year: 'numeric', month:
     <div class="after">
       {next && <a class="next" href={`/${next.id}`}>Next · {next.data.title} &rarr;</a>}
       <a href="/essays">&larr; all essays</a>
+      <a href="/centrehold.pdf" download>Save all six essays (PDF)</a>
       {d.substack && <a href={d.substack} class="mono">also on Substack</a>}
       <a href="/assumptions">the assumptions this rests on &rarr;</a>
     </div>
