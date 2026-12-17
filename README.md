@@ -19,7 +19,7 @@ publishes.
   Put the matching 4:3 illustrations in `public/plates/NN/1.svg`, `2.svg` and so on. The
   build checks that each anchor and file exists. Text and footnotes stay in the Markdown.
 
-The story details in `public/etchings/` sit outside the reading column. The dated phone edition at `public/centrehold.pdf` is a static collection of the six illustrated essays. Refresh that edition when revising the essays.
+The story details in `public/etchings/` sit outside the reading column. The dated phone edition at `public/centrehold.pdf` is a static collection of the seven illustrated essays. Refresh that edition when revising the essays.
 
 ## Lanes
 
